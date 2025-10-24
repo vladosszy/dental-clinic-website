@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pearl Dental</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Лого" />
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Головна</a></li>
+          <li><a href="#">Про клініку</a></li>
+          <li><a href="#">Послуги</a></li>
+          <li><a href="#">Онлайн запис</a></li>
+          <li><a href="#">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>    
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Попрощайтеся з проблемами зубів!</h1>
+        <p>Ми надаємо повний спектр професійних стоматологічних послуг для всієї родини</p>
+        <a href="#appointment" class="btn">Записатись на прийом</a>
+      </div>
+    </section>   
+    <section class="features-section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-content">
+              <h4>Висококласна клініка</h4>
+              <p>Надаємо найкращі стоматологічні послуги</p>
+            </div>
+          </div>          
+          <div class="feature-item">
+            <div class="feature-content">
+              <h4>99% Задоволених клієнтів</h4>
+              <p>Наші клієнти нам довіряють</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-content">
+              <h4>Професійні лікарі</h4>
+              <p>Тільки досвідчені стоматологи</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-content">
+              <h4>Швидке обслуговування</h4>
+              <p>Ваші зуби – всього за 30 хвилин</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>        
+    <section class="services-list" id="services-list">
+      <div class="container">
+        <div class="services-row">
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon1.png') }}" alt="Косметична стоматологія">
+            <h3>Косметична стоматологія →</h3>
+            <div class="line"></div>
+            <p>Покращення зовнішнього вигляду зубів, ясен та/або прикусу.</p>
+          </div>
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon2.png') }}" alt="Невідкладна допомога">
+            <h3>Невідкладна стоматологічна допомога →</h3>
+            <div class="line"></div>
+            <p>Надання термінової допомоги у гострих ситуаціях.</p>
+          </div>
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon3.png') }}" alt="Дитяча стоматологія">
+            <h3>Дитяча стоматологія →</h3>
+            <div class="line"></div>
+            <p>Лікування, пломбування та видалення молочних зубів, корекція прикусу тощо.</p>
+          </div>
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon4.png') }}" alt="Гігієнічні послуги">
+            <h3>Гігієнічні послуги →</h3>
+            <div class="line"></div>
+            <p>Наші стоматологи пропонують професійну гігієну порожнини рота.</p>
+          </div>
+        </div>
+        <div class="services-row center-row">
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon5.png') }}" alt="Профілактичні послуги">
+            <h3>Профілактичні послуги →</h3>
+            <div class="line"></div>
+            <p>Огляд, чистка зубів та планові рентгенівські знімки.</p>
+          </div>
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon6.png') }}" alt="Догляд за яснами">
+            <h3>Догляд за яснами →</h3>
+            <div class="line"></div>
+            <p>Глибоке чищення та турбота про здоров'я ясен.</p>
+          </div>
+          <div class="service-card">
+            <img src="{{ url_for('static', filename='images/icon7.png') }}" alt="Корекція прикусу">
+            <h3>Корекція прикусу →</h3>
+            <div class="line"></div>
+            <p>Наші спеціалісти допоможуть відновити правильний прикус.</p>
+          </div>
+        </div>
+      </div>
+    </section>  
+    <section class="about-section">
+      <div class="about-container">
+        <div class="about-image">
+          <img src="{{ url_for('static', filename='images/about-photo.jpg') }}" alt="Про нас">
+        </div>
+        <div class="about-text-block">
+          <p class="section-subtitle">Про нас</p>
+          <h2 class="about-title">Ми встановлюємо нові стандарти якості та безпеки для наших пацієнтів.</h2>
+          <p class="about-highlight">Стоматологія «Pearl Dental» – це ідеальне місце для вирішення будь-яких стоматологічних потреб.</p>
+          <p class="about-description">
+            Ми гарантуємо професійний і водночас доступний стоматологічний догляд для кожного.<br>
+            Наша клініка обладнана сучасними технологіями та інструментами, щоб наші пацієнти отримували найвищий рівень послуг.
+          </p>
+          <ul class="about-list">
+            <li><span class="plus-icon">+</span> Професійні лікарі</li>
+            <li><span class="plus-icon">+</span> Економія коштів</li>
+            <li><span class="plus-icon">+</span> Спокійніший стан</li>
+            <li><span class="plus-icon">+</span> Онлайн консультації</li>
+            <li><span class="plus-icon">+</span> Підвищений комфорт</li>
+          </ul>
+          <p class="about-services-note">
+            Пропонуємо широкий спектр послуг: від загальної та естетичної стоматології до ортодонтії, пародонтології та ендодонтії.
+          </p>
+        </div>
+      </div>
+    </section>  
+    <section class="special-offers-section">
+      <div class="special-offers-header">
+        <p class="section-subtitle">Спеціальні пропозиції</p>
+        <h2 class="special-title">Спеціальні пропозиції місяця.</h2>
+        <p class="special-subtext">Скористайтесь нашими спеціальними пропозиціями та знижками!</p>
+      </div>
+    </section> 
+    <section class="offers-section">
+      <div class="offer-cards">
+        <div class="offer-card">
+          <img src="{{ url_for('static', filename='images/first-visit.jpg') }}" alt="Перший візит">
+          <h3>Мій перший візит — 10% знижки</h3>
+          <p class="text-gray">Зробіть свій перший візит до нашої клініки ще приємнішим — отримайте додаткову знижку 10%. Жодного стресу для вас чи вашого бюджету!</p>
+          <p class="text-gray">— Плановий огляд зубів;<br>— Рекомендації щодо догляду за зубами.</p>
+          <a href="#contact" class="btn-orange">Записатись зараз</a>
+        </div>
+        <div class="offer-card">
+          <img src="{{ url_for('static', filename='images/implants.jpg') }}" alt="Зубні імпланти">
+          <h3>Знижки на зубні імпланти</h3>
+          <p class="text-gray">Ми розуміємо, що зубні імпланти — це значні витрати. Саме тому ми пропонуємо різноманітні знижки на наші імпланти.</p>
+          <p class="text-gray">Ми пропонуємо знижки від 10% до 20%, залежно від типу та кількості імплантів.</p>
+          <a href="#contact" class="btn-orange">Записатись зараз</a>
+        </div>
+        <div class="offer-card blue-box">
+          <h3 class="white-text">Додаткові пропозиції</h3>
+          <div class="blue-line"></div>
+          <p class="white-text-small">Не пропустіть можливість скористатись нашими додатковими пропозиціями! Дізнатись про них можете нижче</p>
+          <ul class="blue-list">
+            <li><span class="dot"></span>Мій перший стоматолог 10% знижки</li>
+            <li><span class="dot"></span>Здорові зуби — Здорове життя</li>
+            <li><span class="dot"></span>10% знижки на відбілювання зубів</li>
+            <li><span class="dot"></span>Місяць стоматологічних перевірок</li>
+          </ul>
+        </div>
+      </div>
+    </section>   
+    <section class="steps-section">
+      <div class="steps-container">
+        <div class="steps-text">
+          <p class="steps-subtitle">— Кроки</p>
+          <h2 class="steps-title">Прагнемо створити безпечну культуру.</h2>
+          <p class="steps-description">Лише чотири кроки, до ідеально здорової посмішки.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-box">
+            <img src="{{ url_for('static', filename='images/icon_1.png') }}" alt="Планування">
+            <div class="step-text">
+              <h3>Планування</h3>
+              <p>Зплануйте ваш візит Pearl Dental онлайн.</p>
+            </div>
+          </div>
+          <div class="step-box">
+            <img src="{{ url_for('static', filename='images/icon_2.png') }}" alt="Лікування">
+            <div class="step-text">
+              <h3>Лікування</h3>
+              <p>Наша клініка надає різноманітні послуги.</p>
+            </div>
+          </div>
+          <div class="step-box">
+            <img src="{{ url_for('static', filename='images/icon_3.png') }}" alt="Візит">
+            <div class="step-text">
+              <h3>Візит</h3>
+              <p>Приходьте на первинний огляд зубів.</p>
+            </div>
+          </div>
+          <div class="step-box">
+            <img src="{{ url_for('static', filename='images/icon_4.png') }}" alt="Догляд">
+            <div class="step-text">
+              <h3>Догляд за зубами</h3>
+              <p>Отримайте рекомендації щодо подальшого догляду за зубами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cta-section" id="consultation">
+      <div class="cta-container">
+        <img src="{{ url_for('static', filename='images/consult_icon.png') }}" alt="Іконка консультації" class="cta-icon">
+        <h2 class="cta-title">Запишіться на консультацію сьогодні.</h2>
+        <p class="cta-subtitle">
+          Напишіть нам <a href="mailto:pearldental@email.com">pearldental@email.com</a>
+          або подзвоніть <a href="tel:+12345678900">+1 (234) 567 89 00</a>
+        </p>
+        <p class="cta-note">Первинна консультація безкоштовна.</p>
+        <div class="cta-buttons">
+          <a href="#appointment" class="btn btn-orange">Записатись зараз</a>
+          <a href="#services-list" class="btn btn-transparent">Наші послуги</a>
+        </div>
+      </div>
+    </section>    
+    <section class="reviews-section">
+      <div class="container reviews-container">
+        <div class="reviews-text">
+          <p class="reviews-label">Відгуки</p>
+          <h2 class="reviews-title">Що кажуть наші пацієнти</h2>
+          <p class="reviews-subtitle">Ми одна з найкращих клінік в нашому регіоні тому що:</p>
+          <ul class="reviews-list">
+            <li><span class="plus-icon">+</span> Наші лікарі високо кваліфіковані;</li>
+            <li><span class="plus-icon">+</span> Ми працюємо з найкращими матеріалами;</li>
+            <li><span class="plus-icon">+</span> Без болю та без страху перед стоматологом!</li>
+          </ul>
+          <a href="#" class="btn btn-orange">Залиште відгук</a>
+        </div>
+        <div class="reviews-slider-wrapper">
+          <button class="slider-btn prev-btn">‹</button>
+          <div class="reviews-slider">
+            <div class="testimonial-pair active">
+              <div class="testimonial">
+                <img src="{{ url_for('static', filename='images/user1.png') }}" alt="Олег Петрович" class="testimonial-icon">
+                <h3 class="testimonial-name">Олег Петрович</h3>
+                <p class="testimonial-procedure">Пломбування зубів</p>
+                <p class="testimonial-text">"Я дуже задоволений результатом! Персонал клініки створює приємну атмосферу та пояснює кожен крок процедури. Все пройшло швидко та безболісно!"</p>
+                <p class="testimonial-date">12 квітня 2025</p>
+              </div>
+              <div class="testimonial">
+                <img src="{{ url_for('static', filename='images/user.png') }}" alt="Ірина Коваленко" class="testimonial-icon">
+                <h3 class="testimonial-name">Ірина Коваленко</h3>
+                <p class="testimonial-procedure">Викривлення прикусу</p>
+                <p class="testimonial-text">"Завдяки сучасному підходу лікарів я позбулася проблем із прикусом. Лікування було ретельно сплановане та виконане з високою якістю. Щиро дякую клініці!"</p>
+                <p class="testimonial-date">28 квітня 2025</p>
+              </div>
+            </div>
+            <div class="testimonial-pair">
+              <div class="testimonial">
+                <img src="{{ url_for('static', filename='images/user.png') }}" alt="Марія Іваненко" class="testimonial-icon">
+                <h3 class="testimonial-name">Марія Іваненко</h3>
+                <p class="testimonial-procedure">Професійна чистка зубів</p>
+                <p class="testimonial-text">"Мій досвід у цій клініці був неймовірний! Лікарі дуже уважні та професійні. Я отримала детальні рекомендації та якісну чистку зубів. Рекомендую всім!"</p>
+                <p class="testimonial-date">2 травня 2025</p>
+              </div>
+              <div class="testimonial">
+                <img src="{{ url_for('static', filename='images/user.png') }}" alt="Олег Петрович" class="testimonial-icon">
+                <h3 class="testimonial-name">Олег Петрович</h3>
+                <p class="testimonial-procedure">Пломбування зубів</p>
+                <p class="testimonial-text">"Я дуже задоволений результатом! Персонал клініки створює приємну атмосферу та пояснює кожен крок процедури. Все пройшло швидко та безболісно!"</p>
+                <p class="testimonial-date">12 квітня 2025</p>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn next-btn">›</button>
+        </div>
+      </div>
+    </section>                                               
+  </main>
+  <script>
+    const pairs = document.querySelectorAll('.testimonial-pair');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+    let currentIndex = 0;
+  
+    function showPair(index) {
+      pairs.forEach((pair, i) => {
+        pair.classList.toggle('active', i === index);
+      });
+    }
+  
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % pairs.length;
+      showPair(currentIndex);
+    });
+  
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + pairs.length) % pairs.length;
+      showPair(currentIndex);
+    });
+  
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % pairs.length;
+      showPair(currentIndex);
+    }, 8000); 
+  
+    showPair(currentIndex);
+  </script>
+  <section class="news-section">
+    <div class="container news-container">
+      <p class="news-label">— Новини та статті</p>
+      <h2 class="news-title">Все, що вам потрібно знати про зуби</h2>
+      <p class="news-subtitle">Дізнайтесь більше про стоматологічний догляд та зуби</p>
+  
+      <div class="news-cards">
+        <div class="news-card">
+          <img src="{{ url_for('static', filename='images/article1.jpg') }}" alt="Чистка зубів">
+          <h3 class="news-card-title">Чистка — це командний спорт</h3>
+          <p class="news-card-text">Багато батьків вважають, що зуби їх малюків не потребують догляду тому що потім їх замінять постійні. Вони не знають до чого це може призвести...</p>
+          <a href="/booking" class="btn btn-orange">Дізнатись більше</a>
+        </div>
+  
+        <div class="news-card">
+          <img src="{{ url_for('static', filename='images/article2.jpg') }}" alt="Паління та догляд">
+          <h3 class="news-card-title">Паління та догляд за зубами</h3>
+          <p class="news-card-text">Всі знають про поганий вплив тютюну на здоров'я ротової порожнини та здоров'я вцілому, але більшість людей всерівно продовжують палити...</p>
+          <a href="/booking" class="btn btn-orange">Дізнатись більше</a>
+        </div>
+  
+        <div class="news-card">
+          <img src="{{ url_for('static', filename='images/article3.jpg') }}" alt="Регулярні огляди">
+          <h3 class="news-card-title">Регулярні огляди</h3>
+          <p class="news-card-text">Профілактичні огляди допомагають зберегти здоров’я зубів та уникнути проблем у майбутньому...</p>
+          <a href="/booking" class="btn btn-orange">Дізнатись більше</a>
+        </div>
+      </div>
+    </div>
+  </section>  
+   <section class="cta-section">
+    <div class="container cta-container">
+      <div class="cta-left">
+        <h2>Маєте проблеми з зубами?</h2>
+      </div>
+      <div class="cta-center">
+        <p>Напишіть нам <a href="mailto:pearldental@email.com">pearldental@email.com</a></p>
+      </div>
+      <div class="cta-right">
+        <a href="#contact" class="btn-transparent">Зв'язатися з нами</a>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section" style="background-image: url('/static/images/bg.jpg'); background-size: cover; background-position: center;">
+    <div class="container contact-container">
+      <div class="contact-form-box">
+        <p class="contact-label">— Зворотній зв'язок</p>
+        <h2 class="contact-title">Хочете здорову посмішку?</h2>
+        <p class="contact-subtitle">Заповніть форму нижче, та отримайте безкоштовну первиннку консультацію.</p>
+        <form action="/send-message" method="POST" class="contact-form">
+          <input type="text" name="name" placeholder="Ім'я" required>
+          <input type="tel" name="phone" placeholder="Номер телефону" required>
+          <button type="submit" class="btn btn-orange">Замовити зворотній зв'язок</button>
+        </form>
+      </div>
+    </div>
+  </section>  
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-logo">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Pearl Dental">
+      </div>
+      <div class="footer-info">
+        <h3 class="footer-title">Pearl Dental</h3>
+        <p class="footer-contact">📧 pearldental@email.com</p>
+        <p class="footer-contact">📞 +0 123 456 789</p>
+      </div>
+    </div>
+  </footer>      
+</body>
+</html>
